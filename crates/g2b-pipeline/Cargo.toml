@@ -1,0 +1,14 @@
+[package]
+name = "g2b-pipeline"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+g2b-arch.workspace = true
+g2b-binary.workspace = true
+g2b-ir.workspace = true
+g2b-jvm.workspace = true
+g2b-svm.workspace = true
+serde.workspace = true
+thiserror.workspace = true

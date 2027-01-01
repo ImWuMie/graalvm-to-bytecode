@@ -1,0 +1,10 @@
+[package]
+name = "g2b-svm"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+g2b-binary.workspace = true
+serde.workspace = true
+thiserror.workspace = true

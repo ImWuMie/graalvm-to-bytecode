@@ -1,0 +1,8 @@
+target/
+**/*.exe
+**/*.jar
+**/*.class
+**/*.pdb
+**/*.obj
+**/*.lib
+**/*.exp

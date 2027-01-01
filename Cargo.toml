@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/g2b-binary",
+    "crates/g2b-svm",
+    "crates/g2b-arch",
+    "crates/g2b-ir",
+    "crates/g2b-jvm",
+    "crates/g2b-pipeline",
+    "crates/g2b-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+
+[workspace.dependencies]
+anyhow = "1.0"
+thiserror = "2.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+object = { version = "0.36", features = ["pe", "read_core"] }
+iced-x86 = "1.21"
+clap = { version = "4.5", features = ["derive"] }
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+noak = "0.7"
+g2b-binary = { path = "crates/g2b-binary" }
+g2b-svm = { path = "crates/g2b-svm" }
+g2b-arch = { path = "crates/g2b-arch" }
+g2b-ir = { path = "crates/g2b-ir" }
+g2b-jvm = { path = "crates/g2b-jvm" }
+g2b-pipeline = { path = "crates/g2b-pipeline" }
